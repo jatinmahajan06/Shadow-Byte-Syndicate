@@ -72,9 +72,9 @@ export const TECH_TEAM: readonly TeamMemberProfile[] = [
     category: "Tech Team",
   },
   {
-    id: "chadar-meheta",
-    name: "Chadar Meheta",
-    imagePath: "/team/Chadar-Meheta.jpg",
+    id: "chandar-mehta",
+    name: "Chandar Mehta",
+    imagePath: "/team/Chandar-Mehta.jpg",
     category: "Tech Team",
   },
   {
@@ -102,9 +102,9 @@ export const TECH_TEAM: readonly TeamMemberProfile[] = [
     category: "Tech Team",
   },
   {
-    id: "yadhnesh-gandhele",
-    name: "Yadhnesh Gandhele",
-    imagePath: "/team/Yadhnesh-Gandhele.jpg",
+    id: "yadnesh-gandhele",
+    name: "Yadnesh Gandhele",
+    imagePath: "/team/Yadnesh-Gandhele.jpg",
     category: "Tech Team",
   },
   {
